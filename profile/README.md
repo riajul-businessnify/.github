@@ -27,7 +27,6 @@ The goal is simple: reduce the technical complexity of launching and managing an
 ## Explore Businessnify
 
 - Website: https://businessnify.com/
-- Founder: https://businessnify.com/founder
 - Email: riajul@businessnify.com
 - LinkedIn: https://www.linkedin.com/company/businessnify
 
